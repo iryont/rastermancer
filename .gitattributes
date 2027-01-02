@@ -1,0 +1,2 @@
+# Normalize line endings to LF before commits
+* text=auto eol=lf

@@ -1,0 +1,5 @@
+build
+.vs
+# notes which stay on the computer of their author
+/*.md
+!/README.md

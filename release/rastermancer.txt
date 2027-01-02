@@ -1,0 +1,49 @@
+Rastermancer - play old Windows games on today's computers
+
+1. Copy all files of this archive into the folder of your game,
+   beside the .exe file of the game.
+2. Start the game as usual.
+
+That is all, only DOS games need other steps, see below.
+If Windows asks whether to replace files, the game has its own version of them,
+so make a copy of the old ones, then replace them.
+If you already use an older Rastermancer, replace all of its files except
+rastermancer.ini, which has your settings.
+To remove Rastermancer, delete its files, also rastermancer-report.txt, and put
+your copies back.
+
+To change a setting, start rastermancer-settings.exe beside the game. Windows
+warns about downloaded programs which it does not know yet: choose "More info"
+and "Run anyway", or change rastermancer.ini with the text editor instead.
+
+When something does not work, https://github.com/iryont/rastermancer has more
+advice. If that does not help, tell us the name of the game and what you see:
+https://github.com/iryont/rastermancer/issues
+Please add the file rastermancer-report.txt, which every start of the game
+writes into its folder, or beside dosbox-x.exe, without your name in it.
+
+Copying all files is fine, because a game only takes the right ones:
+
+  ddraw.dll                               games for DirectX 7 or older
+  d3d8.dll                                games for DirectX 8
+  d3d9.dll                                games for DirectX 9
+  glide.dll, glide2x.dll, glide3x.dll     games for 3dfx cards (Glide)
+  rastermancer-settings.exe               shows the settings and changes them
+  rastermancer.ini                        the settings, also for the text editor
+
+DOS games with a 3dfx card run in the program DOSBox-X:
+
+1. Copy glide2x.dll from the folder DOSBox-X of this archive beside
+   dosbox-x.exe. Only a DOSBox-X with 32 bits needs the other glide2x.dll.
+   If you do not know yours, try the other one when the game does not find the
+   3dfx card.
+2. Open dosbox-x.conf, which is there too, with the text editor. Look for
+   [voodoo], go down to the line which begins with glide and change false
+   to true.
+3. If the folder of the game has a file GLIDE2X.OVL, give it another name.
+4. Choose 3dfx in the setup program of the game, or start its 3dfx version.
+To change a setting, copy rastermancer-settings.exe and rastermancer.ini beside
+dosbox-x.exe as well.
+
+This program is free, everybody may use and share it.
+rastermancer-license.txt has the terms.

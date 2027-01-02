@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Visual Studio 18 2026",
+      "toolset": "ClangCL",
+      "binaryDir": "${sourceDir}/build/${presetName}"
+    },
+    { "name": "x86", "inherits": "base", "architecture": "Win32" },
+    { "name": "x64", "inherits": "base", "architecture": "x64" }
+  ],
+  "buildPresets": [
+    { "name": "x86", "configurePreset": "x86", "configuration": "Release" },
+    { "name": "x86-debug", "configurePreset": "x86", "configuration": "Debug" },
+    { "name": "x64", "configurePreset": "x64", "configuration": "Release" }
+  ],
+  "testPresets": [
+    { "name": "x86", "configurePreset": "x86", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "x86-debug", "configurePreset": "x86", "configuration": "Debug", "output": { "outputOnFailure": true } },
+    { "name": "x64", "configurePreset": "x64", "configuration": "Release", "output": { "outputOnFailure": true } }
+  ],
+  "packagePresets": [
+    { "name": "x86", "configurePreset": "x86", "configurations": ["Release"], "generators": ["ZIP"] }
+  ]
+}

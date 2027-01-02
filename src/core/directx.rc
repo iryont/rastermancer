@@ -1,0 +1,22 @@
+#include <winver.h>
+
+// some games look at the version of a library before they load it, this is the number of the last DirectX 9
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 4, 9, 0, 904
+PRODUCTVERSION 4, 9, 0, 904
+FILEOS VOS__WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileVersion", "4.09.00.0904"
+            VALUE "ProductVersion", "4.09.00.0904"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

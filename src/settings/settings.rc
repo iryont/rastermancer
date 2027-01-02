@@ -1,0 +1,27 @@
+#include <windows.h>
+
+// the window of rastermancer-settings.exe, 100 and more are the lists in the order of the table in settings.cpp,
+// FOOTER_TOP there is the height at which the gray area with the buttons begins
+1 DIALOGEX 0, 0, 252, 172
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Display", -1, 11, 11, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 100, 100, 11, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Sharpness", -1, 11, 27, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 101, 100, 27, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Smooth edges", -1, 11, 43, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 102, 100, 43, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Sharp floors and walls", -1, 11, 59, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 103, 100, 59, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Brightness", -1, 11, 75, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 104, 100, 75, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Frames per second (FPS)", -1, 11, 91, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 105, 100, 91, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Show the FPS", -1, 11, 107, 88, 12, SS_CENTERIMAGE
+    COMBOBOX 106, 100, 107, 141, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT "Changes take effect the next time you start the game.", -1, 11, 127, 230, 8
+    PUSHBUTTON "Defaults", 3, 11, 150, 54, 15
+    DEFPUSHBUTTON "Save", IDOK, 128, 150, 54, 15
+    PUSHBUTTON "Cancel", IDCANCEL, 187, 150, 54, 15
+END
